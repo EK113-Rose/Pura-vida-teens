@@ -20,7 +20,7 @@ export default function Home() {
         <p className="lead">Babysitting, pet sitting, cleaning, cooking, tutoring and house sitting, after school and on weekends.</p>
         <div className="hero-actions">
           <Button href="/book/" variant="on-photo">
-            Book a teen <Icon name="arrow" size={18} />
+            Book <Icon name="arrow" size={18} />
           </Button>
         </div>
       </PhotoPanel>
