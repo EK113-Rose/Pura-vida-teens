@@ -1,0 +1,57 @@
+/* Extra layout just for the /style page */
+.style-hero { min-height: 82vh; }
+.logo-teens { color: #cfe3a6; }
+.section .lead { margin-top: 8px; }
+
+.swatches {
+  list-style: none;
+  margin: 24px 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.swatch { display: flex; flex-direction: column; gap: 2px; font-size: 0.85rem; }
+.swatch__color {
+  height: 84px;
+  border-radius: 18px;
+  display: flex;
+  align-items: flex-end;
+  padding: 10px 12px;
+  font-family: var(--display);
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+  box-shadow: inset 0 0 0 1px rgba(27, 46, 31, 0.08);
+}
+.swatch__name { font-weight: 700; font-size: 1rem; }
+.swatch code { font-size: 0.82rem; color: var(--muted); }
+.swatch__meta { color: var(--muted); line-height: 1.35; }
+
+.font-grid { display: grid; gap: 14px; margin-top: 20px; }
+.font-card { background: var(--white); border-radius: var(--radius); padding: 22px; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 10px; }
+.font-card__label { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--palm); }
+.font-card__display { font-family: var(--display); font-variation-settings: "SOFT" 100; font-size: 2.6rem; line-height: 1.05; font-weight: 700; }
+.font-card__body { font-size: 1.15rem; }
+.font-card__why { color: var(--muted); font-size: 0.95rem; }
+
+.button-row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 20px 0; }
+.mini-panel { min-height: 220px; border-radius: var(--radius); overflow: hidden; }
+.mini-panel .photo-panel__inner { padding: 60px 22px 22px; display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+.mini-panel__text { font-weight: 600; }
+
+.card-grid { display: grid; gap: 18px; margin-top: 22px; }
+.note-stack { display: grid; gap: 12px; margin-top: 18px; }
+.note--mist { background: var(--mist); }
+.note--mist svg { color: var(--lagoon); }
+
+.plan { list-style: none; margin: 20px 0 0; padding: 0; display: grid; gap: 10px; }
+.plan li { background: var(--white); border-radius: 18px; padding: 16px 18px; display: flex; flex-direction: column; gap: 2px; box-shadow: var(--shadow); }
+.plan__photo { color: var(--lagoon); font-weight: 700; font-size: 0.95rem; }
+.plan__why { color: var(--muted); font-size: 0.95rem; }
+
+@media (min-width: 720px) {
+  .swatches { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .font-grid, .card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .plan { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

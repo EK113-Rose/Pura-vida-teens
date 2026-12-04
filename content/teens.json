@@ -1,0 +1,66 @@
+{
+  "categories": [
+    {
+      "id": "babysitting",
+      "name": "Babysitting",
+      "price": "From $10",
+      "about": "Fun, careful help with your kids while you're busy or out.",
+      "icon": "heart",
+      "background": "beach"
+    },
+    {
+      "id": "house-sitting",
+      "name": "House sitting",
+      "price": "Custom",
+      "about": "We check on your house, water plants and bring in the mail while you're away.",
+      "icon": "house",
+      "background": "forest"
+    },
+    {
+      "id": "cleaning",
+      "name": "Cleaning",
+      "price": "From $10",
+      "about": "Tidying and cleaning, done properly. Nothing hidden in drawers!",
+      "icon": "spray",
+      "background": "beach"
+    },
+    {
+      "id": "pet-sitting",
+      "name": "Pet sitting",
+      "price": "From $10",
+      "about": "Feeding, walking and cuddling your pets.",
+      "icon": "paw",
+      "background": "forest"
+    },
+    {
+      "id": "cooking",
+      "name": "Cooking",
+      "price": "From $10",
+      "about": "Help in the kitchen: food prep, simple meals and baking.",
+      "icon": "chef",
+      "background": "beach"
+    },
+    {
+      "id": "tutoring",
+      "name": "Tutoring",
+      "price": "From $10",
+      "about": "Homework help, reading and practice in the subjects you need.",
+      "icon": "book",
+      "background": "forest"
+    }
+  ],
+  "teens": [
+    {
+      "id": "frosya",
+      "name": "Frosya",
+      "bio": "[BIO: a sentence or two about Frosya and the jobs she loves most.]",
+      "categories": ["babysitting", "house-sitting", "cleaning", "pet-sitting", "cooking", "tutoring"]
+    },
+    {
+      "id": "ellie",
+      "name": "Ellie",
+      "bio": "[BIO: a sentence or two about Ellie and the jobs she loves most.]",
+      "categories": ["babysitting", "house-sitting", "cleaning", "pet-sitting", "cooking", "tutoring"]
+    }
+  ]
+}
