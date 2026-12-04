@@ -161,7 +161,8 @@ async function bookings(browser) {
   await page.fill('input[name="name"]', "Robot");
   await page.fill('input[name="email"]', "robot@example.com");
   await page.fill('textarea[name="message"]', "spam");
-  await page.check('input[name="botcheck"]', { force: true });
+  // robots fill in the hidden box; people can't see it, so tick it with code
+  await page.$eval('input[name="botcheck"]', (el) => { el.checked = true; });
   const b2 = sent.length;
   await page.click('button[type="submit"]');
   await page.waitForTimeout(500);
