@@ -75,8 +75,8 @@ p { margin: 0; }
   background-position: center;
   isolation: isolate;
 }
-.photo-panel--beach { background-position: 30% 35%; }  /* keep the palms in view on phones */
-.photo-panel--forest { background-position: center; }
+.photo-panel--beach { background-position: 45% 50%; }  /* keep water, sand and palms in view on phones */
+.photo-panel--forest { background-position: 78% center; }  /* show the jungle side of the photo */
 .photo-panel::before {
   content: "";
   position: absolute;
